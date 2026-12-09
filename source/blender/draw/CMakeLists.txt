@@ -15,6 +15,7 @@ set(INC
   ../compositor/algorithms
   ../compositor/cached_resources
   ../compositor/derived_resources
+  ../compositor/utilities
 
   ../../../intern/opensubdiv
 )
@@ -362,6 +363,7 @@ set(SHADER_SRC_DRAW
   intern/shaders/draw_pointcloud_lib.glsl
   intern/shaders/draw_pointcloud.bsl.hh
   intern/shaders/draw_resource_finalize.bsl.hh
+  intern/shaders/draw_transparency_lib.bsl.hh
   intern/shaders/draw_view_clipping_lib.glsl
   intern/shaders/draw_view_finalize.bsl.hh
   intern/shaders/draw_view_lib.glsl
@@ -509,7 +511,6 @@ set(SHADER_SRC_EEVEE
   engines/eevee/shaders/eevee_surfel_list.bsl.hh
   engines/eevee/shaders/eevee_surfel_ray.bsl.hh
   engines/eevee/shaders/eevee_thickness_lib.bsl.hh
-  engines/eevee/shaders/eevee_transparency.bsl.hh
   engines/eevee/shaders/eevee_uniform.bsl.hh
   engines/eevee/shaders/eevee_utility_tx.bsl.hh
   engines/eevee/shaders/eevee_velocity.bsl.hh
@@ -563,9 +564,7 @@ set(SHADER_SRC_OVERLAY
   engines/overlay/shaders/overlay_edit_uv_image.bsl.hh
   engines/overlay/shaders/overlay_extra.bsl.hh
   engines/overlay/shaders/overlay_facing.bsl.hh
-  engines/overlay/shaders/overlay_grid_frag.glsl
-  engines/overlay/shaders/overlay_grid_vert.glsl
-  engines/overlay/shaders/overlay_grid_common_lib.glsl
+  engines/overlay/shaders/overlay_grid.bsl.hh
   engines/overlay/shaders/overlay_gsplat.bsl.hh
   engines/overlay/shaders/overlay_image.bsl.hh
   engines/overlay/shaders/overlay_image_border.bsl.hh
