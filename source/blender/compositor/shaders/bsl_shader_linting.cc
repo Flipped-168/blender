@@ -6,68 +6,68 @@
  * Compile shader files as C++ inside one compilation unit to lint syntax and get IDE integration.
  */
 
-// #include "compositor_alpha_crop.glsl"
-// #include "compositor_bilateral_blur.glsl"
-// #include "compositor_bokeh_blur.glsl"
-// #include "compositor_bokeh_blur_variable_size.glsl"
-// #include "compositor_bokeh_image.glsl"
-// #include "compositor_box_mask.glsl"
-// #include "compositor_compute_preview.glsl"
+#include "compositor_bilateral_blur.bsl.hh"           /* IWYU pragma: export */
+#include "compositor_bokeh_blur.bsl.hh"               /* IWYU pragma: export */
+#include "compositor_bokeh_blur_variable_size.bsl.hh" /* IWYU pragma: export */
+#include "compositor_bokeh_image.bsl.hh"              /* IWYU pragma: export */
+#include "compositor_box_mask.bsl.hh"                 /* IWYU pragma: export */
+#include "compositor_compute_preview.bsl.hh"          /* IWYU pragma: export */
 // #include "compositor_convert.glsl"
-// #include "compositor_cryptomatte_image.glsl"
-// #include "compositor_cryptomatte_matte.glsl"
-// #include "compositor_cryptomatte_pick.glsl"
-// #include "compositor_defocus_blur.glsl"
-// #include "compositor_defocus_radius_from_depth.glsl"
-// #include "compositor_defocus_radius_from_scale.glsl"
-// #include "compositor_despeckle.glsl"
-// #include "compositor_deriche_gaussian_blur.glsl"
-// #include "compositor_deriche_gaussian_blur_sum.glsl"
-// #include "compositor_directional_blur.glsl"
-// #include "compositor_displace.glsl"
-// #include "compositor_displace_anisotropic.glsl"
-#include "compositor_double_edge_mask_compute_boundary.bsl.hh" /* IWYU pragma: export */
-#include "compositor_double_edge_mask_compute_gradient.bsl.hh" /* IWYU pragma: export */
-#include "compositor_downsampled_gaussian_downsample.bsl.hh"   /* IWYU pragma: export */
-#include "compositor_downsampled_gaussian_filter.bsl.hh"       /* IWYU pragma: export */
-#include "compositor_downsampled_gaussian_reconstruct.bsl.hh"  /* IWYU pragma: export */
-// #include "compositor_edge_filter.glsl"
-// #include "compositor_ellipse_mask.glsl"
-// #include "compositor_filter.glsl"
-// #include "compositor_flip.glsl"
-// #include "compositor_gamma_correct.glsl"
-// #include "compositor_glare_bloom_downsample.glsl"
-// #include "compositor_glare_bloom_upsample.glsl"
-// #include "compositor_glare_ghost_accumulate.glsl"
-// #include "compositor_glare_ghost_base.glsl"
-// #include "compositor_glare_highlights.glsl"
-// #include "compositor_glare_kernel_downsample.glsl"
-// #include "compositor_glare_mix.glsl"
-// #include "compositor_glare_simple_star_anti_diagonal_pass.glsl"
-// #include "compositor_glare_simple_star_diagonal_pass.glsl"
-// #include "compositor_glare_simple_star_horizontal_pass.glsl"
-// #include "compositor_glare_simple_star_vertical_pass.glsl"
-// #include "compositor_glare_streaks_accumulate.glsl"
-// #include "compositor_glare_streaks_filter.glsl"
-// #include "compositor_glare_sun_beams.glsl"
-// #include "compositor_glare_write_glare_output.glsl"
-// #include "compositor_glare_write_highlights_output.glsl"
-// #include "compositor_id_mask.glsl"
-// #include "compositor_image_coordinates_normalized.glsl"
-// #include "compositor_image_coordinates_pixel.glsl"
-// #include "compositor_image_coordinates_uniform.glsl"
-// #include "compositor_image_crop.glsl"
-#include "compositor_inpaint_compute_boundary.bsl.hh" /* IWYU pragma: export */
-#include "compositor_inpaint_compute_region.bsl.hh"   /* IWYU pragma: export */
-#include "compositor_inpaint_fill_region.bsl.hh"      /* IWYU pragma: export */
-#include "compositor_jump_flooding.bsl.hh"            /* IWYU pragma: export */
-#include "compositor_keying_compute_image.bsl.hh"     /* IWYU pragma: export */
-#include "compositor_keying_compute_matte.bsl.hh"     /* IWYU pragma: export */
-#include "compositor_keying_extract_chroma.bsl.hh"    /* IWYU pragma: export */
-#include "compositor_keying_replace_chroma.bsl.hh"    /* IWYU pragma: export */
-#include "compositor_keying_screen.bsl.hh"            /* IWYU pragma: export */
-#include "compositor_keying_tweak_matte.bsl.hh"       /* IWYU pragma: export */
-#include "compositor_kuwahara_anisotropic.bsl.hh"     /* IWYU pragma: export */
+#include "compositor_crop_alpha.bsl.hh"                           /* IWYU pragma: export */
+#include "compositor_crop_image.bsl.hh"                           /* IWYU pragma: export */
+#include "compositor_cryptomatte_image.bsl.hh"                    /* IWYU pragma: export */
+#include "compositor_cryptomatte_matte.bsl.hh"                    /* IWYU pragma: export */
+#include "compositor_cryptomatte_pick.bsl.hh"                     /* IWYU pragma: export */
+#include "compositor_defocus_blur.bsl.hh"                         /* IWYU pragma: export */
+#include "compositor_defocus_radius_from_depth.bsl.hh"            /* IWYU pragma: export */
+#include "compositor_defocus_radius_from_scale.bsl.hh"            /* IWYU pragma: export */
+#include "compositor_deriche_gaussian_blur.bsl.hh"                /* IWYU pragma: export */
+#include "compositor_deriche_gaussian_blur_sum.bsl.hh"            /* IWYU pragma: export */
+#include "compositor_despeckle.bsl.hh"                            /* IWYU pragma: export */
+#include "compositor_directional_blur.bsl.hh"                     /* IWYU pragma: export */
+#include "compositor_displace.bsl.hh"                             /* IWYU pragma: export */
+#include "compositor_displace_anisotropic.bsl.hh"                 /* IWYU pragma: export */
+#include "compositor_double_edge_mask_compute_boundary.bsl.hh"    /* IWYU pragma: export */
+#include "compositor_double_edge_mask_compute_gradient.bsl.hh"    /* IWYU pragma: export */
+#include "compositor_downsampled_gaussian_downsample.bsl.hh"      /* IWYU pragma: export */
+#include "compositor_downsampled_gaussian_filter.bsl.hh"          /* IWYU pragma: export */
+#include "compositor_downsampled_gaussian_reconstruct.bsl.hh"     /* IWYU pragma: export */
+#include "compositor_ellipse_mask.bsl.hh"                         /* IWYU pragma: export */
+#include "compositor_filter.bsl.hh"                               /* IWYU pragma: export */
+#include "compositor_filter_edge.bsl.hh"                          /* IWYU pragma: export */
+#include "compositor_flip.bsl.hh"                                 /* IWYU pragma: export */
+#include "compositor_gamma_correct.bsl.hh"                        /* IWYU pragma: export */
+#include "compositor_glare_bloom_downsample.bsl.hh"               /* IWYU pragma: export */
+#include "compositor_glare_bloom_upsample.bsl.hh"                 /* IWYU pragma: export */
+#include "compositor_glare_ghost_accumulate.bsl.hh"               /* IWYU pragma: export */
+#include "compositor_glare_ghost_base.bsl.hh"                     /* IWYU pragma: export */
+#include "compositor_glare_highlights.bsl.hh"                     /* IWYU pragma: export */
+#include "compositor_glare_kernel_downsample.bsl.hh"              /* IWYU pragma: export */
+#include "compositor_glare_mix.bsl.hh"                            /* IWYU pragma: export */
+#include "compositor_glare_simple_star_anti_diagonal_pass.bsl.hh" /* IWYU pragma: export */
+#include "compositor_glare_simple_star_diagonal_pass.bsl.hh"      /* IWYU pragma: export */
+#include "compositor_glare_simple_star_horizontal_pass.bsl.hh"    /* IWYU pragma: export */
+#include "compositor_glare_simple_star_vertical_pass.bsl.hh"      /* IWYU pragma: export */
+#include "compositor_glare_streaks_accumulate.bsl.hh"             /* IWYU pragma: export */
+#include "compositor_glare_streaks_filter.bsl.hh"                 /* IWYU pragma: export */
+#include "compositor_glare_sun_beams.bsl.hh"                      /* IWYU pragma: export */
+#include "compositor_glare_write_glare_output.bsl.hh"             /* IWYU pragma: export */
+#include "compositor_glare_write_highlights_output.bsl.hh"        /* IWYU pragma: export */
+#include "compositor_id_mask.bsl.hh"                              /* IWYU pragma: export */
+#include "compositor_image_coordinates_normalized.bsl.hh"         /* IWYU pragma: export */
+#include "compositor_image_coordinates_pixel.bsl.hh"              /* IWYU pragma: export */
+#include "compositor_image_coordinates_uniform.bsl.hh"            /* IWYU pragma: export */
+#include "compositor_inpaint_compute_boundary.bsl.hh"             /* IWYU pragma: export */
+#include "compositor_inpaint_compute_region.bsl.hh"               /* IWYU pragma: export */
+#include "compositor_inpaint_fill_region.bsl.hh"                  /* IWYU pragma: export */
+#include "compositor_jump_flooding.bsl.hh"                        /* IWYU pragma: export */
+#include "compositor_keying_compute_image.bsl.hh"                 /* IWYU pragma: export */
+#include "compositor_keying_compute_matte.bsl.hh"                 /* IWYU pragma: export */
+#include "compositor_keying_extract_chroma.bsl.hh"                /* IWYU pragma: export */
+#include "compositor_keying_replace_chroma.bsl.hh"                /* IWYU pragma: export */
+#include "compositor_keying_screen.bsl.hh"                        /* IWYU pragma: export */
+#include "compositor_keying_tweak_matte.bsl.hh"                   /* IWYU pragma: export */
+#include "compositor_kuwahara_anisotropic.bsl.hh"                 /* IWYU pragma: export */
 #include "compositor_kuwahara_anisotropic_compute_structure_tensor.bsl.hh" /* IWYU pragma: export */
 #include "compositor_kuwahara_classic.bsl.hh"                       /* IWYU pragma: export */
 #include "compositor_lens_distortion_horizontal.bsl.hh"             /* IWYU pragma: export */
@@ -87,8 +87,8 @@
 #include "compositor_movie_distortion.bsl.hh"                       /* IWYU pragma: export */
 #include "compositor_normalize.bsl.hh"                              /* IWYU pragma: export */
 // #include "compositor_ocio_processor.glsl"
-#include "compositor_pad.bsl.hh" /* IWYU pragma: export */
-// #include "compositor_parallel_reduction.glsl"
+#include "compositor_pad.bsl.hh"                             /* IWYU pragma: export */
+#include "compositor_parallel_reduction.bsl.hh"              /* IWYU pragma: export */
 #include "compositor_pixelate.bsl.hh"                        /* IWYU pragma: export */
 #include "compositor_plane_deform.bsl.hh"                    /* IWYU pragma: export */
 #include "compositor_plane_deform_anisotropic.bsl.hh"        /* IWYU pragma: export */
